@@ -19,7 +19,7 @@ To run AGRippin, you have to set the following environment variables:
     ANDROID_HOME deve essere settata come path di Android sdk (C:\Android\android-sdk)
     JAVA_HOME deve essere settata come path di Java jdk (C:\Java\jdk1.7.0_170)
 
-Furthermore, you have add the following paths to the PATH environment variable:
+Furthermore, you have to add the following paths to the PATH environment variable:
 
 * ant "bin" directory (C:\apache-ant-1.9.3\bin)
 * jdk "bin" directory (C:\Java\jdk1.7.0_25\bin)
