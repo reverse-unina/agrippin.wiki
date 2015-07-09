@@ -28,7 +28,9 @@ Furthermore, you have to add the following paths to the PATH environment variabl
 * android sdk subdirectory containing the file "aapt.exe" (C:\Android\android-sdk\buildtools\17.0.0)
 
 As an example:
+
     ANDROID_HOME="C:\Android\android-sdk"
     JAVA_HOME="C:\Java\jdk1.7.0_25"
     PATH="%PATH%;C:\Android\android-sdk/platform-tools;C:\Android\androidsdk\tools;C:\Android\android-sdk\buildtools\17.0.0;C:\Ant\bin;C:\Java\jdk1.7.0_25\bin”
+
 
