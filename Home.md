@@ -33,4 +33,5 @@ As an example:
     JAVA_HOME="C:\Java\jdk1.7.0_25"
     PATH="%PATH%;C:\Android\android-sdk/platform-tools;C:\Android\androidsdk\tools;C:\Android\android-sdk\buildtools\17.0.0;C:\Ant\bin;C:\Java\jdk1.7.0_25\bin”
 
+## Preliminary Operations
 
