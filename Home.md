@@ -14,20 +14,21 @@ AGrippin is a toolset for test case generation for Android applications that inc
 
 ## Environment Variables
 
-Tali operazioni consistono nel settaggio di alcune variabili d’ambiente:
+To run AGRippin, you have to set the following environment variables:
 
-    ANDROID_HOME deve essere settata come path di Android sdk (es: C:\Android\android-sdk)
-    JAVA_HOME deve essere settata come path di Java jdk (es: C:\Java\jdk1.7.0_170)
+    ANDROID_HOME deve essere settata come path di Android sdk (C:\Android\android-sdk)
+    JAVA_HOME deve essere settata come path di Java jdk (C:\Java\jdk1.7.0_170)
 
-La variabile d’ambiente PATH deve contenere i seguenti percorsi:
-- cartella bin di ant (es: C:\apache-ant-1.9.3\bin)
-- cartella bin di Java jdk (es: C:\Java\jdk1.7.0_25\bin)
-- cartella dell’sdk contenente emulator.exe (es: C:\Android\android-sdk/tools)
-- cartella dell’sdk contenente adb.exe (es: C:\Android\android-sdk\platform-tools)
-- cartella dell’sdk contenente il file aapt.exe. (es C:\Android\android-sdk\buildtools\17.0.0);
-Un esempio completo è:
- ANDROID_HOME="C:\Android\android-sdk"
- JAVA_HOME="C:\Java\jdk1.7.0_25"
- PATH="%PATH%;C:\Android\android-sdk/platform-tools;C:\Android\androidsdk\tools;C:\Android\android-sdk\buildtools\17.0.0;C:\Ant\bin;C:\Java\jdk1.7.0_2
+Furthermore, you have add the following paths to the PATH environment variable:
 
-5\bin”.
+* ant "bin" directory (C:\apache-ant-1.9.3\bin)
+* jdk "bin" directory (C:\Java\jdk1.7.0_25\bin)
+* android sdk subdirectory containing the file "emulator.exe" (C:\Android\android-sdk\tools)
+* android sdk subdirectory containing the file "adb.exe" (C:\Android\android-sdk\platform-tools)
+* android sdk subdirectory containing the file "aapt.exe" (C:\Android\android-sdk\buildtools\17.0.0)
+
+As an example:
+    ANDROID_HOME="C:\Android\android-sdk"
+    JAVA_HOME="C:\Java\jdk1.7.0_25"
+    PATH="%PATH%;C:\Android\android-sdk/platform-tools;C:\Android\androidsdk\tools;C:\Android\android-sdk\buildtools\17.0.0;C:\Ant\bin;C:\Java\jdk1.7.0_25\bin”
+
