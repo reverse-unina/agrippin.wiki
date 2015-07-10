@@ -40,12 +40,26 @@ The Telnet Client featured by Windows 7 (or 8) is not installed by default. This
 1. Open "Control Panel"
 2. Choose "Programs and Features"
 3. Click on "Turn Windows features on or off"
-4. Select "Telnet Client"
+4. Check the Checkbox near to "Telnet Client"
 5. Click on the "OK" button
 
 # Preliminary Operations
 
 ## Creation of the Android Virtual Device (AVD)
+
+AndroidRipper must be executed on an Android Virtual Device (AVD). 
+The AVD can be created by exploiting the AVD Manager tool provided by the Android SDK.
+
+The AVD must be configured whit the following parameters:
+
+* **Target:** Android 2.3.3 - API Level 10 (or newer)
+* **Device Ram Size** 512MB (or more)
+* **Max VM Heap:** 128 MB
+* **Internal Storage:** 200 MB (or more)
+* **SD Card Size:** 64 MB (or more)
+* **Snapshot:** Enabled
+
+> **Warning:** it is strongly recommended to create a new AVD for any Ripping execution.
 
 ## Creation of the Test Project
 
