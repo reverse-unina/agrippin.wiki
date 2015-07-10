@@ -106,11 +106,27 @@ The AGRippin Toolset can be configured to vary the parameters influencing the te
 * **Appname:** Name of the AUT
 * **Exp_dir:** Path of the directory that will contain the results of the experiment.
 * **testPath:**
-* **testPath:**
-* **testPath:**
-* **testPath:**
-* **testPath:**
-* **testPath:**
+* **avdName:**
+* **appPath:**
+* **appPackage:**
+* **mainClass:**
+* **testSuitePath:**
+* **testClass:**
+* **avd_folder:**
+* **sdkPath:**
+* **ex_dir:**
+* **nIterations:**
+* **turnover:**
+* **parentSub:**
+* **crossover:**
+* **dim_min:**
+* **grownFactor:**
+* **iteq:**
+* **npulse:**
+* **optimize:**
+* **navigation:**
+* **Debug:**
+* **Seed:**
 
 # Output
 
