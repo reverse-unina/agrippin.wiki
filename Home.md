@@ -7,6 +7,7 @@ AGrippin is a toolset for test cases generation for Android applications that in
 ## Software
 
 * Windows 7 or Windows 8
+* ADT Bundle Windows 20130219
 * JDK v.1.7.0.170 or greater
 * Android Developer Tool v22.3.0-887826
 * Android 2.3.3 libraries (Android SDK Manager)
@@ -65,6 +66,24 @@ The AVD must be configured whit the following parameters:
 
 ## Creation of the Test Project
 
+> **Note:** the Application Under Testing (AUT) should already be in your Workspace.
+
+Before executin AGRippin you have to create an "Android Test Project" using Eclipse ADT Bundle. For this purpose download [this zip file](https://github.com/reverse-unina/agrippin/blob/master/test_template.zip).
+
+Using the "Import Wizard" of the Eclipse IDE import this project in your Workspace.
+
+![Eclipse Import](https://github.com/reverse-unina/agrippin/blob/master/docs/images/new-test-project-001.png)
+![Eclipse Import](https://github.com/reverse-unina/agrippin/blob/master/docs/images/new-test-project-002.png)
+
+The imported project should look like this:
+
+![Imported Project](https://github.com/reverse-unina/agrippin/blob/master/docs/images/new-test-project-003.png)
+
+Create a new "Android Test Project" for your AUT in the Workspace. During the wizard, select "Android 2.3.3" as your "Build Target".
+
+![Android Test Project](https://github.com/reverse-unina/agrippin/blob/master/docs/images/new-test-project-004.png)
+![Android Test Project](https://github.com/reverse-unina/agrippin/blob/master/docs/images/new-test-project-005.png)
+![Android Test Project](https://github.com/reverse-unina/agrippin/blob/master/docs/images/new-test-project-006.png)
 
 
 # Toolset Configuration
