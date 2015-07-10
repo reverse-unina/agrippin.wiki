@@ -35,6 +35,14 @@ As an example:
 
 ## Installing the Telnet Client
 
+The Telnet Client featured by Windows 7 (or 8) is not installed by default. This utility is needed in order to save the state of the Android Virtual Device (AVD). To install this tool:
+
+1. Open "Control Panel"
+2. Choose "Programs and Features"
+3. Click on "Turn Windows features on or off"
+4. Select "Telnet Client"
+5. Click on the "OK" button
+
 # Preliminary Operations
 
 ## Creation of the Android Virtual Device (AVD)
