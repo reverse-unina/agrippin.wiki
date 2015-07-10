@@ -37,7 +37,7 @@ As an example:
 
 # Preliminary Operations
 
-## Creation the Android Virtual Device (AVD)
+## Creation of the Android Virtual Device (AVD)
 
 ## Creation of the Test Project
 
