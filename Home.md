@@ -85,5 +85,18 @@ Create a new "Android Test Project" for your AUT in the Workspace. During the wi
 ![Android Test Project](https://github.com/reverse-unina/agrippin/blob/master/docs/images/new-test-project-005.png)
 ![Android Test Project](https://github.com/reverse-unina/agrippin/blob/master/docs/images/new-test-project-006.png)
 
+Copy and Overwrite the following directories in the newely created Android Test Project from the Template Project: "ripper_src", "droid_models", "src", "libs".
+
+![Copy and Overwrite](https://github.com/reverse-unina/agrippin/blob/master/docs/images/new-test-project-007.png)
+
+The Android Test Project now should look like this:
+
+![Copy and Overwrite](https://github.com/reverse-unina/agrippin/blob/master/docs/images/new-test-project-008.png)
+
+> **Warning:** please check that the "ripper_src" and "droid_models" directories are correctly seen as "Source Folders". It is strongly recommended to copy the directories one directory at a time.
+
+Open the AndroidManifest.xml from the Android Test Project and change the "Package" to "it.unina.androidripper".
+
+![Package](https://github.com/reverse-unina/agrippin/blob/master/docs/images/new-test-project-009.png)
 
 # Toolset Configuration
