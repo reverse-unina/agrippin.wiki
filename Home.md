@@ -50,6 +50,8 @@ The Telnet Client featured by Windows 7 (or 8) is not installed by default. This
 AndroidRipper must be executed on an Android Virtual Device (AVD). 
 The AVD can be created by exploiting the AVD Manager tool provided by the Android SDK.
 
+![AVD Configuration](https://github.com/reverse-unina/agrippin/blob/master/docs/images/avd-configuration.PNG)
+
 The AVD must be configured whit the following parameters:
 
 * **Target:** Android 2.3.3 - API Level 10 (or newer)
