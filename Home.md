@@ -1,6 +1,6 @@
 # AGRippin
 
-AGrippin is a toolset for test case generation for Android applications that incorporates a Search-Based Testing Technique.
+AGrippin is a toolset for test cases generation for Android applications that incorporates a Search-Based Testing Technique.
 
 # Prerequisites
 
@@ -33,5 +33,12 @@ As an example:
     JAVA_HOME="C:\Java\jdk1.7.0_25"
     PATH="%PATH%;C:\Android\android-sdk/platform-tools;C:\Android\androidsdk\tools;C:\Android\android-sdk\buildtools\17.0.0;C:\Ant\bin;C:\Java\jdk1.7.0_25\bin”
 
-## Preliminary Operations
+## Installing the Telnet Client
 
+# Preliminary Operations
+
+## Creation the Android Virtual Device (AVD)
+
+## Creation of the Test Project
+
+# Toolset Configuration
