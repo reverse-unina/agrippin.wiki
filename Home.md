@@ -164,6 +164,12 @@ As an example, we report a sample configuration file:
     debug = yes
     seed = 0
 
+## Launch AGRippin
+
+To run AGRippin you should launch the script:
+
+    genetic_test_launcher.bat
+
 ## Output
 
 In the directory configured in the parameter "Exp_dir" the Toolset puts the outputs of the experiments.
