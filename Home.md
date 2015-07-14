@@ -99,7 +99,11 @@ Open the AndroidManifest.xml from the Android Test Project and change the "Packa
 
 ![Package](https://github.com/reverse-unina/agrippin/blob/master/docs/images/new-test-project-009.png)
 
-# Toolset Configuration
+# Running AGRippin
+
+To run AGRippin you should download [this zip file](https://github.com/reverse-unina/agrippin/blob/master/agrippin.zip?raw=true).
+
+## Toolset Configuration
 
 The AGRippin Toolset can be configured to vary the parameters influencing the technique execution. To change the configuration of the Toolset you should edit the "config.properties" file. Follows a brief description of each parameter in the file.
 
@@ -160,11 +164,7 @@ As an example, we report a sample configuration file:
     debug = yes
     seed = 0
 
-# Running AGRippin
-
-To run AGRippin you should download [this zip file](https://github.com/reverse-unina/agrippin/blob/master/agrippin.zip?raw=true).
-
-# Output
+## Output
 
 In the directory configured in the parameter "Exp_dir" the Toolset puts the outputs of the experiments.
 
