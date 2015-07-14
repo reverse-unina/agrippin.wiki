@@ -7,7 +7,7 @@ AGrippin is a toolset for test cases generation for Android applications that in
 ## Software
 
 * Windows 7 or Windows 8
-* ADT Bundle Windows 20130219
+* ADT Bundle Windows 20130219 ([Win32](http://dl.google.com/android/adt/adt-bundle-windows-x86-20140702.zip), [Win64](http://dl.google.com/android/adt/adt-bundle-windows-x86_64-20140702.zip))
 * JDK v.1.7.0.170 or greater
 * Android Developer Tool v22.3.0-887826
 * Android 2.3.3 libraries (Android SDK Manager)
